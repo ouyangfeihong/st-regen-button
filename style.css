@@ -1,0 +1,53 @@
+#qr_regen_fab {
+  position: fixed;
+  right: 28px;
+  top: 42%;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  line-height: 1;
+  color: #eaeaef;
+  background: rgba(32, 32, 40, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  z-index: 30000;
+  transition: background 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+#qr_regen_fab:hover {
+  background: rgba(66, 66, 82, 0.96);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+#qr_regen_fab:active {
+  transform: scale(0.93);
+}
+
+/* 窄屏：挪回右下，避免压住正文 */
+@media (max-width: 1200px) {
+  #qr_regen_fab {
+    right: 18px;
+    top: auto;
+    bottom: 110px;
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  #qr_regen_fab {
+    right: 12px;
+    bottom: 92px;
+    width: 42px;
+    height: 42px;
+    font-size: 21px;
+  }
+}
